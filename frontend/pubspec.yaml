@@ -1,0 +1,25 @@
+name: qvault_web
+description: QVault secure frontend
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.1.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^0.8.5+3
+  http: 1.3.0
+  provider: ^6.1.2
+  qr_flutter: ^4.1.0
+  qr_code_scanner: ^1.0.1
+  google_fonts: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
